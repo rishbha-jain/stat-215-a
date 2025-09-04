@@ -1,0 +1,5 @@
+name = "Rishbha Jain"
+SID = "0123456789"
+email = "rishbha_jain@berkeley.edu"
+github_name = "rishbha-jain"
+
